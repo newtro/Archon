@@ -17,7 +17,7 @@
     "cloudflared": "^0.7.1",
     "discord.js": "^14.27.0",
     "fastify": "^5.12.1",
-    "glob": "^11.1.0",
+    "glob": "^15.0.3",
     "openai": "^4.104.0",
     "simple-git": "^3.36.0",
     "telegraf": "^4.16.3",
